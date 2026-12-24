@@ -4,3 +4,9 @@ updates:
     directory: /container
     schedule:
       interval: daily
+    ignore:
+      # pin major and minor version to stay on LTS
+      - dependency-name: mediawiki
+        update-types:
+          - version-update:semver-major
+          - version-update:semver-minor
