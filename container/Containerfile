@@ -1,4 +1,4 @@
-FROM docker.io/mediawiki:1.43-fpm@sha256:c8dc36423dc1d4410be450bc5ce83c02b01e662e8c96092c1e153e46b49501ad
+FROM docker.io/mediawiki:1.43-fpm@sha256:b4822a9a503942777e79d13c08f81c2323363c203138b76e3bf5386954291ad3
 
 RUN apt-get update && apt-get install -y \
     nginx supervisor \
